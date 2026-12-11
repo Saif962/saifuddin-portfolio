@@ -1,100 +1,81 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Professional portfolio of Saif Uddin, Electrical and Electronic Engineer and researcher.">
-  <title>Saif Uddin | EEE Engineer & Researcher</title>
-  <style>
-    :root { --navy:#10243a; --blue:#1769aa; --light:#f4f7fb; --text:#243447; --muted:#617286; }
-    * { box-sizing:border-box; }
-    html { scroll-behavior:smooth; }
-    body { margin:0; font-family:Arial,Helvetica,sans-serif; color:var(--text); line-height:1.65; background:#fff; }
-    header { background:linear-gradient(135deg,#10243a,#1769aa); color:#fff; padding:72px 20px 62px; text-align:center; }
-    header h1 { margin:0 0 10px; font-size:clamp(2.2rem,5vw,3.5rem); }
-    header p { margin:6px auto; max-width:760px; font-size:1.08rem; }
-    nav { background:#fff; position:sticky; top:0; z-index:5; display:flex; justify-content:center; flex-wrap:wrap; gap:8px 22px; padding:14px; box-shadow:0 2px 12px #10243a18; }
-    nav a { color:var(--navy); text-decoration:none; font-weight:700; font-size:.94rem; }
-    nav a:hover { color:var(--blue); }
-    main { max-width:980px; margin:auto; padding:28px 20px 60px; }
-    section { padding:28px 0; border-bottom:1px solid #e5ebf2; scroll-margin-top:72px; }
-    h2 { color:var(--navy); margin:0 0 16px; font-size:1.65rem; }
-    h3 { color:var(--blue); margin:8px 0 4px; }
-    .intro { font-size:1.08rem; }
-    .card { background:var(--light); border-radius:12px; padding:18px 20px; margin:14px 0; }
-    .meta { color:var(--muted); margin-top:0; }
-    ul { padding-left:22px; }
-    a { color:var(--blue); }
-    .contact a { overflow-wrap:anywhere; }
-    footer { text-align:center; padding:24px 16px; background:var(--navy); color:#fff; }
-    @media (max-width:600px) { header { padding:54px 18px; } nav { gap:8px 14px; } main { padding:18px 17px 42px; } }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Saif Uddin — Electrical and Electronic Engineer, researcher, and computational modelling enthusiast.">
+<meta name="theme-color" content="#101b2d">
+<title>Saif Uddin | Engineer & Researcher</title>
+<style>
+:root{--navy:#101b2d;--ink:#1c2a3d;--muted:#607086;--blue:#3678f6;--cyan:#65d6d0;--paper:#f4f7fb;--line:#e2e9f2}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 Inter,Arial,sans-serif}
+a{color:inherit}.wrap{width:min(1080px,calc(100% - 40px));margin:auto}
+.top{position:sticky;top:0;z-index:5;background:#fffffff2;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-weight:850;font-size:1.2rem;text-decoration:none;letter-spacing:-.04em}.brand span{color:var(--blue)}
+.links{display:flex;gap:20px;flex-wrap:wrap}.links a{text-decoration:none;color:var(--muted);font-size:.9rem;font-weight:700}.links a:hover{color:var(--blue)}
+.hero{background:radial-gradient(circle at 85% 20%,#65d6d033,transparent 28%),linear-gradient(125deg,#101b2d,#193b63);color:white;padding:86px 0}
+.hero-grid{display:grid;grid-template-columns:1.5fr .8fr;gap:48px;align-items:center}
+.eyebrow,.kicker{font-size:.74rem;font-weight:850;letter-spacing:.15em;text-transform:uppercase;color:#a9c5ff}
+h1{font-size:clamp(2.8rem,7vw,5rem);line-height:1.04;letter-spacing:-.06em;margin:18px 0}
+h1 span{color:var(--cyan)}.lead{max-width:680px;color:#d1dceb;font-size:1.1rem}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-block;padding:11px 18px;border-radius:9px;text-decoration:none;font-weight:800;font-size:.92rem}
+.primary{background:var(--cyan);color:#102039}.outline{border:1px solid #ffffff66;color:white}
+.profile{padding:25px;border:1px solid #ffffff2b;border-radius:18px;background:#ffffff10}
+.monogram{width:72px;height:72px;border-radius:17px;display:grid;place-items:center;background:linear-gradient(135deg,var(--cyan),#8daeff);color:#102039;font-size:1.7rem;font-weight:900;margin-bottom:18px}
+.profile h2{font-size:1.1rem;margin:0 0 5px}.profile p{color:#c5d3e3;margin:0;font-size:.93rem}.rule{height:1px;background:#ffffff30;margin:18px 0}
+main{padding:30px 0 70px}.section{padding:48px 0;border-bottom:1px solid var(--line)}
+.section h2{font-size:clamp(1.8rem,4vw,2.35rem);line-height:1.2;letter-spacing:-.04em;color:var(--navy);margin:7px 0 15px}
+.intro{color:var(--muted);max-width:700px;margin:0 0 24px}
+.card{background:white;border:1px solid var(--line);border-radius:14px;padding:21px;box-shadow:0 8px 26px #10243a0a}
+.card h3{color:var(--navy);font-size:1.05rem;line-height:1.4;margin:0 0 6px}
+.meta{color:var(--muted);font-size:.88rem;margin:0 0 10px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.pub{background:linear-gradient(130deg,#fff,#edf4ff);border:1px solid #dce7f6;border-radius:15px;padding:24px}
+.pub-label{font-size:.73rem;color:var(--blue);font-weight:850;letter-spacing:.13em;text-transform:uppercase}
+.pub h3{color:var(--navy);font-size:1.15rem;line-height:1.5;margin:10px 0}
+.pub p{color:var(--muted);margin:0}
+.timeline{display:grid;gap:13px}.item{display:grid;grid-template-columns:195px 1fr;gap:20px;background:white;border:1px solid var(--line);border-radius:13px;padding:20px}
+.date{font-size:.87rem;font-weight:800;color:var(--blue)}.item h3{margin:0 0 4px;color:var(--navy);font-size:1.03rem}.item p{margin:0;color:var(--muted);font-size:.93rem}
+.tags{display:flex;gap:9px;flex-wrap:wrap;list-style:none;padding:0;margin:18px 0 0}
+.tags li{background:#edf3ff;color:#31558a;border:1px solid #dce6f5;padding:6px 11px;border-radius:99px;font-size:.82rem;font-weight:750}
+.contact{background:var(--navy);color:white;border-radius:17px;padding:28px;display:flex;justify-content:space-between;gap:25px;align-items:center}
+.contact h2{color:white;margin:5px 0}.contact p{color:#c5d3e3;margin:0}.contact-links{display:grid;gap:8px}.contact-links a{color:white;text-decoration:none;font-weight:700;overflow-wrap:anywhere}.contact-links a:hover{color:var(--cyan)}
+footer{text-align:center;background:#0b1422;color:#91a0b3;padding:24px;font-size:.85rem}
+@media(max-width:760px){nav{align-items:flex-start;flex-direction:column;padding:13px 0}.links{gap:9px 15px}.hero{padding:60px 0}.hero-grid,.grid3{grid-template-columns:1fr}.grid2{grid-template-columns:1fr}.item{grid-template-columns:1fr;gap:4px}.contact{align-items:flex-start;flex-direction:column}}
+</style>
 </head>
 <body>
-  <header>
-    <h1>Saif Uddin</h1>
-    <p><strong>Electrical &amp; Electronic Engineer | Researcher | Computational Modelling Enthusiast</strong></p>
-    <p>Interested in research, simulation, data analysis, power systems, and sustainable energy technologies.</p>
-  </header>
-  <nav aria-label="Main navigation">
-    <a href="#about">About</a><a href="#education">Education</a><a href="#research">Research</a>
-    <a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#interests">Interests</a><a href="#contact">Contact</a>
-  </nav>
-  <main>
-    <section id="about">
-      <h2>About Me</h2>
-      <p class="intro">I am an Electrical and Electronic Engineering graduate from Shyamoli Engineering College, affiliated with the University of Dhaka. My academic and research experience includes Density Functional Theory (DFT), computational modelling, and energy-related engineering topics. I am keen to contribute to research and engineering projects through analytical thinking, technical learning, and practical problem-solving.</p>
-    </section>
-    <section id="education">
-      <h2>Education</h2>
-      <div class="card">
-        <h3>B.Sc. in Electrical &amp; Electronic Engineering</h3>
-        <p class="meta">Shyamoli Engineering College, University of Dhaka (Affiliated) | 2025</p>
-        <p>CGPA: 2.92/4.00</p>
-      </div>
-      <div class="card">
-        <h3>Higher Secondary Certificate (Science)</h3>
-        <p class="meta">Moulvibazar Government College | 2019</p>
-        <p>GPA: 4.17/5.00</p>
-      </div>
-      <div class="card">
-        <h3>Secondary School Certificate (Science)</h3>
-        <p class="meta">Kashinath Alauddin High School and College | 2017</p>
-        <p>GPA: 4.50/5.00</p>
-      </div>
-    </section>
-    <section id="research">
-      <h2>Research &amp; Publication</h2>
-      <div class="card">
-        <h3>First-Author Peer-Reviewed Research Article</h3>
-        <p><em>Density Functional Theory Based Study of CO2 Vibrational Frequencies in Dimer Ionic Liquids</em></p>
-      </div>
-      <p><strong>Research areas:</strong></p>
-      <ul><li>Density Functional Theory (DFT)</li><li>Computational Chemistry</li><li>Molecular Modelling</li><li>CO2 Absorption in Ionic Liquids</li></ul>
-    </section>
-    <section id="projects">
-      <h2>Academic Projects</h2>
-      <div class="card"><h3>DFT Simulation of CO2 Absorption in Ionic Liquids</h3><p>Computational study focused on molecular interactions and CO2 absorption in ionic-liquid systems.</p></div>
-      <div class="card"><h3>Power Distribution System Analysis</h3><p>Academic project focused on the analysis of electrical power distribution systems.</p></div>
-    </section>
-    <section id="experience">
-      <h2>Professional Experience &amp; Training</h2>
-      <div class="card"><h3>Plant Engineer – Power Plant Department</h3><p class="meta">Manisha Engineering | November 2025 – June 2026</p><p>Worked in power-plant engineering activities involving electrical upkeep, troubleshooting, preventive maintenance, and coordination of technical work.</p></div>
-      <div class="card"><h3>Intern Engineer</h3><p class="meta">Dhaka Electric Supply Company (DESCO) | August 2025 – September 2025</p></div>
-      <div class="card"><h3>Industrial Training – Electrical &amp; Instrumentation</h3><p class="meta">TICI, BCIC | 2024–2025</p></div>
-    </section>
-    <section id="interests">
-      <h2>Areas of Interest</h2>
-      <ul><li>Electrical Power Systems</li><li>Renewable and Sustainable Energy</li><li>Industrial Automation</li><li>Electrical Instrumentation</li><li>Computational Modelling &amp; Simulation</li><li>Data Analysis</li></ul>
-    </section>
-    <section id="contact" class="contact">
-      <h2>Contact</h2>
-      <p><strong>Email:</strong> <a href="mailto:saifdueee@gmail.com">saifdueee@gmail.com</a></p>
-      <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/lbssaifuddin" target="_blank" rel="noopener">linkedin.com/in/lbssaifuddin</a></p>
-      <p><strong>GitHub:</strong> <a href="https://github.com/Saif962" target="_blank" rel="noopener">github.com/Saif962</a></p>
-      <p><strong>Location:</strong> Sunamganj, Bangladesh</p>
-    </section>
-  </main>
-  <footer>© 2026 Saif Uddin. All rights reserved.</footer>
-</body>
-</html>
+<div class="top"><div class="wrap"><nav><a class="brand" href="#home">Saif<span>.</span></a><div class="links"><a href="#about">About</a><a href="#education">Education</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></nav></div></div>
+<header class="hero" id="home"><div class="wrap hero-grid"><div>
+<div class="eyebrow">Engineer · Researcher · Lifelong Learner</div>
+<h1>Saif <span>Uddin</span></h1>
+<p class="lead">Electrical &amp; Electronic Engineer with research experience in Density Functional Theory (DFT), computational modelling, and energy-related engineering. Interested in simulation, data analysis, power systems, and sustainable technologies.</p>
+<div class="actions"><a class="btn primary" href="#contact">Get in touch</a><a class="btn outline" href="https://www.linkedin.com/in/lbssaifuddin" target="_blank" rel="noopener">LinkedIn Profile</a></div>
+</div><aside class="profile"><div class="monogram">SU</div><h2>Professional Profile</h2><p>Electrical &amp; Electronic Engineering</p><div class="rule"></div><p><strong>Education</strong><br>B.Sc. in EEE · 2025</p><div class="rule"></div><p><strong>Research focus</strong><br>Computational Modelling · DFT · Energy Systems</p></aside></div></header>
+<main class="wrap">
+<section class="section" id="about"><div class="kicker">Introduction</div><h2>About Me</h2><p class="intro">A brief overview of my academic background, research interests, and engineering experience.</p><article class="card"><p>I am an Electrical and Electronic Engineering graduate from Shyamoli Engineering College, affiliated with the University of Dhaka. My academic and research experience includes Density Functional Theory (DFT), computational modelling, and energy-related engineering topics. I have also gained practical exposure to power-plant engineering, electrical maintenance, troubleshooting, and electrical and instrumentation training. I am motivated to contribute to research and engineering projects through analytical thinking, technical learning, and practical problem-solving.</p></article></section>
+<section class="section" id="education"><div class="kicker">Academic background</div><h2>Education</h2><div class="grid3">
+<article class="card"><h3>B.Sc. in Electrical &amp; Electronic Engineering</h3><p class="meta">Shyamoli Engineering College, University of Dhaka (Affiliated) · 2025</p><strong>CGPA: 2.92/4.00</strong></article>
+<article class="card"><h3>Higher Secondary Certificate · Science</h3><p class="meta">Moulvibazar Government College · 2019</p><strong>GPA: 4.17/5.00</strong></article>
+<article class="card"><h3>Secondary School Certificate · Science</h3><p class="meta">Kashinath Alauddin High School and College · 2017</p><strong>GPA: 4.50/5.00</strong></article>
+</div></section>
+<section class="section" id="research"><div class="kicker">Academic contribution</div><h2>Research &amp; Publication</h2><p class="intro">Research interests in computational methods and energy-related molecular systems.</p>
+<article class="pub"><div class="pub-label">First-author · Peer-reviewed research article</div><h3>“Density Functional Theory Based Study of CO2 Vibrational Frequencies in Dimer Ionic Liquids”</h3><p>Research themes: Density Functional Theory (DFT), computational chemistry, molecular modelling, and CO2 absorption in ionic liquids.</p></article>
+<ul class="tags"><li>Density Functional Theory</li><li>Computational Chemistry</li><li>Molecular Modelling</li><li>Ionic Liquids</li><li>CO2 Absorption</li></ul></section>
+<section class="section" id="projects"><div class="kicker">Selected academic work</div><h2>Projects</h2><div class="grid2">
+<article class="card"><h3>DFT Simulation of CO2 Absorption in Ionic Liquids</h3><p class="meta">Computational modelling project</p><p>Academic project focused on computational investigation of CO2 absorption and molecular interactions in ionic-liquid systems.</p></article>
+<article class="card"><h3>Power Distribution System Analysis</h3><p class="meta">Electrical power engineering project</p><p>Academic project focused on the analysis of electrical power distribution systems and related engineering concepts.</p></article>
+</div></section>
+<section class="section" id="experience"><div class="kicker">Industry exposure</div><h2>Experience &amp; Training</h2><div class="timeline">
+<article class="item"><div class="date">November 2025 – June 2026</div><div><h3>Plant Engineer · Power Plant Department</h3><p>Manisha Engineering · Electrical upkeep, troubleshooting, preventive maintenance, and coordination of technical work.</p></div></article>
+<article class="item"><div class="date">August 2025 – September 2025</div><div><h3>Intern Engineer</h3><p>Dhaka Electric Supply Company (DESCO) · Internship experience in the electricity distribution sector.</p></div></article>
+<article class="item"><div class="date">2024 – 2025</div><div><h3>Industrial Training · Electrical &amp; Instrumentation</h3><p>Training and technical exposure at Training Institute for Chemical Industries (TICI), Bangladesh Chemical Industries Corporation (BCIC).</p></div></article>
+</div></section>
+<section class="section" id="interests"><div class="kicker">Professional interests</div><h2>Areas of Interest</h2><ul class="tags"><li>Electrical Power Systems</li><li>Renewable &amp; Sustainable Energy</li><li>Industrial Automation</li><li>Electrical Instrumentation</li><li>Computational Modelling &amp; Simulation</li><li>Data Analysis</li></ul></section>
+<section class="section" id="contact"><div class="contact"><div><div class="kicker" style="color:#9bbcff">Connect</div><h2>Let’s connect.</h2><p>For research, academic, and professional opportunities, feel free to reach out.</p></div><div class="contact-links"><a href="mailto:saifdueee@gmail.com">saifdueee@gmail.com</a><a href="https://www.linkedin.com/in/lbssaifuddin" target="_blank" rel="noopener">LinkedIn Profile ↗</a><a href="https://github.com/Saif962" target="_blank" rel="noopener">GitHub Profile ↗</a><span>Location: Niketon, Gulshan, Dhaka-1212, Bangladesh</span></div></div></section>
+</main><footer>© 2026 Saif Uddin · Professional Portfolio</footer>
+</body></html>
